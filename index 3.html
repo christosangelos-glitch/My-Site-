@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Το Νέο μου Επαγγελματικό Site</title>
+    <style>
+        /* Βασικές Ρυθμίσεις */
+        :root {
+            --primary-color: #2563eb;
+            --secondary-color: #1e40af;
+            --text-dark: #333;
+            --light-bg: #f8fafc;
+        }
+
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            background-color: var(--light-bg);
+            color: var(--text-dark);
+        }
+
+        /* Navigation */
+        nav {
+            background: white;
+            padding: 1rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: var(--primary-color);
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 20px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: var(--text-dark);
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: var(--primary-color);
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+                        url('https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+            height: 60vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-align: center;
+            padding: 0 20px;
+        }
+
+        .hero h1 { font-size: 3rem; margin-bottom: 10px; }
+        .hero p { font-size: 1.2rem; margin-bottom: 20px; }
+
+        /* Κουμπιά */
+        .btn {
+            padding: 12px 25px;
+            background: var(--primary-color);
+            color: white;
+            border: none;
+            border-radius: 25px;
+            cursor: pointer;
+            text-decoration: none;
+            font-size: 1rem;
+            transition: transform 0.2s, background 0.3s;
+        }
+
+        .btn:hover {
+            background: var(--secondary-color);
+            transform: scale(1.05);
+        }
+
+        /* Content Sections */
+        .container {
+            max-width: 1100px;
+            margin: 50px auto;
+            padding: 0 20px;
+        }
+
+        .services {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 30px;
+        }
+
+        .card {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            text-align: center;
+        }
+
+        /* Footer */
+        footer {
+            background: #1e293b;
+            color: white;
+            text-align: center;
+            padding: 40px 0;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">MyBrand</div>
+        <ul>
+            <li><a href="#home">Αρχική</a></li>
+            <li><a href="#services">Υπηρεσίες</a></li>
+            <li><a href="#contact">Επικοινωνία</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero" id="home">
+        <h1>Δημιουργούμε το Μέλλον</h1>
+        <p>Σχεδιασμός ιστοσελίδων που ξεχωρίζουν.</p>
+        <button class="btn" onclick="welcomeMessage()">Μάθετε Περισσότερα</button>
+    </header>
+
+    <section class="container" id="services">
+        <h2 style="text-align:center">Οι Υπηρεσίες μας</h2>
+        <div class="services">
+            <div class="card">
+                <h3>Web Design</h3>
+                <p>Μοντέρνα αισθητική και λειτουργικότητα για κάθε επιχείρηση.</p>
+            </div>
+            <div class="card">
+                <h3>Marketing</h3>
+                <p>Προώθηση στα social media και αναγνωρισιμότητα brand.</p>
+            </div>
+            <div class="card">
+                <h3>Support</h3>
+                <p>Τεχνική υποστήριξη 24/7 για να μην είστε ποτέ μόνοι.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 MyBrand. Δημιουργήθηκε με αγάπη.</p>
+    </footer>
+
+    <script>
+        function welcomeMessage() {
+            alert("Καλώς ήρθατε! Χαιρόμαστε που ενδιαφέρεστε για τις υπηρεσίες μας.");
+        }
+    </script>
+
+</body>
+</html>
